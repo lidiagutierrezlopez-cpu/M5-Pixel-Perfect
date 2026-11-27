@@ -1,34 +1,24 @@
-/* 1. Fuentes de Google Fonts (siempre antes que Tailwind) */
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap");
-
-/* 2. Tailwind */
 @import "tailwindcss";
 
-/* 3. Modo oscuro: se activa cuando <html> tiene la clase .dark */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* 4. Sistema de diseño */
 @theme {
-    /* Colores modo claro */
     --color-marfil: #F5F1E8;
     --color-tinta: #1F1B16;
     --color-dorado: #A8832F;
     --color-burdeos: #7B2D2D;
 
-    /* Colores modo oscuro */
     --color-noche: #141210;
     --color-crema: #EFE8D8;
     --color-dorado-claro: #D6B25E;
 
-    /* Tipografía */
     --font-titulo: "Playfair Display", serif;
     --font-texto: "Inter", sans-serif;;
 
-    /* Sombra y radio */
     --shadow-cuadro: 0 10px 25px rgb(0 0 0 / 0.25);
     --radius-marco: 0.25rem;
 
-    /* Animación (bonus) */
     --animate-aparecer: aparecer 0.8s ease-out both;
 
     @keyframes aparecer {
@@ -43,7 +33,6 @@
     }
 }
 
-/* 5. Estilos base */
 @layer base {
     html {
         scroll-behavior: smooth;
