@@ -17,7 +17,7 @@ function Hero() {
 
                 {/* Botones */}
                 <div className="mt-8 flex flex-wrap gap-4">
-                    <a href="#colecciones" className="-6 py-3 rounded-marco bg-burdeos text-marfil hover:opacity-90 transition">
+                    <a href="#colecciones" className="px-6 py-3 rounded-marco bg-burdeos text-marfil hover:opacity-90 transition">
                         {/* botón principal, ej. "Ver colecciones" */}
                     </a>
                     <a href="#como-funciona" className="px-6 py-3 rounded-marco border border-tinta/30 dark:border-crema/30 hover:border-dorado dark:hover:border-dorado-claro transition">
