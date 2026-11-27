@@ -31,7 +31,7 @@ function Hero() {
                     className="w-full aspect-[4/5] object-cover rounded-marco shadow-cuadro dark:ring-1 dark:ring-dorado-claro/40"
                 />
                 <figcaption className="mt-3 text-sm italic text-tinta/70 dark:text-crema/70">
-                    {/* título, autor y año */}
+                    Spring Flowers, Claude Monet, 1864
                 </figcaption>
             </figure>
         </section>

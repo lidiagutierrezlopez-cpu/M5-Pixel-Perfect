@@ -1,12 +1,10 @@
 const obra = {
-    titulo: '',
-    autor: '',
-    anio: '',
-    tecnica: '',
-    descripcion: '',
-    imagen: '',
-    alt: '',
-}
+    titulo: 'Low Tide at Pourville, near Dieppe, 1882',
+    autor: 'Claude Monet',
+    anio: '1882',
+    tecnica: 'Oil on fabric',
+    descripcion: `Una de las vistas que Claude Monet pintó de Pourville, un pueblo de pescadores en la costa de Normandía. Al artista el pueblo no le parecía nada especial, pero le inspiraban sus playas y acantilados. La pintó en la primavera de 1882, alojado en un pequeño hotel parecido a las casas que se ven al pie del acantilado.`,    imagen: '/img/obraDelDia.jpg',
+    alt: 'Óleo horizontal con el mar en la mitad inferior y un cielo azul despejado en la superior. Desde la derecha entra un acantilado en tonos melocotón, crema y amarillo, con hierba verde en lo alto, que se refleja en el agua. En la estrecha playa se ven pequeñas figuras de personas, y a la izquierda, dunas de arena en el horizonte.',}
 
 function ObraDelDia() {
     return (

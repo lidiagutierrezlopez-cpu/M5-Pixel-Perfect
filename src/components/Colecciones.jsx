@@ -1,10 +1,10 @@
 const colecciones = [
-    { nombre: 'Impresionismo', obras: 120, imagen: '/img/impresionismo.jpg', alt: '' },
-    { nombre: 'Arte japonés', obras: 85, imagen: '/img/japones.jpg', alt: '' },
-    { nombre: 'Antiguo Egipto', obras: 64, imagen: '/img/egipto.jpg', alt: '' },
-    { nombre: 'Retratos', obras: 150, imagen: '/img/retratos.jpg', alt: '' },
-    { nombre: 'Paisajes', obras: 98, imagen: '/img/paisajes.jpg', alt: '' },
-    { nombre: 'Escultura', obras: 72, imagen: '/img/escultura.jpg', alt: '' },
+    { nombre: 'Impresionismo', obras: 120, imagen: '/img/impresionismo.jpg', alt: 'Water Lilies, Monet, 1915' },
+    { nombre: 'Arte japonés', obras: 85, imagen: '/img/japones.jpg', alt: 'Landscape, Sōami, early 1500s' },
+    { nombre: 'Antiguo Egipto', obras: 64, imagen: '/img/egipto.jpg', alt: 'Nome Gods Bearing Offerings, c. 1391–1353 BCE' },
+    { nombre: 'Retratos', obras: 150, imagen: '/img/retratos.jpg', alt: 'Portrait of Dora Wheeler, William Merritt Chase, 1882–83' },
+    { nombre: 'Paisajes', obras: 98, imagen: '/img/paisajes.jpg', alt: 'Rocky, Wooded Landscape with a Dell and Weir, Thomas Gainsborough, 1782–1783' },
+    { nombre: 'Escultura', obras: 72, imagen: '/img/escultura.jpg', alt: 'Fata Morgana, Giambologna, c. 1572' },
 ]
 
 function Colecciones() {
