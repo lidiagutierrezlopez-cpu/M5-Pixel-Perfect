@@ -11,7 +11,6 @@ const obra = {
 function ObraDelDia() {
     return (
         <section id="obra-del-dia" className="max-w-6xl mx-auto px-4 py-16 md:py-24 grid gap-8 lg:grid-cols-3 lg:items-center">
-            {/* Imagen: ocupa 2 de 3 columnas en escritorio */}
             <figure className="lg:col-span-2">
                 <img
                     src={obra.imagen}
@@ -20,7 +19,6 @@ function ObraDelDia() {
                 />
             </figure>
 
-            {/* Cartela */}
             <div className="border-l-4 border-dorado dark:border-dorado-claro pl-6">
                 <p className="text-sm uppercase tracking-widest text-dorado dark:text-dorado-claro">Obra del día</p>
                 <h2 className="mt-3 font-titulo text-3xl md:text-4xl">{obra.titulo}</h2>

@@ -1,7 +1,7 @@
 const pasos = [
-    { numero: '01', titulo: '', texto: '' },
-    { numero: '02', titulo: '', texto: '' },
-    { numero: '03', titulo: '', texto: '' },
+    { numero: '01', titulo: 'Busca', texto: 'Encuentra obras por artista, época o estilo.' },
+    { numero: '02', titulo: 'Explora', texto: 'Mira cada obra en alta calidad y descubre su historia.' },
+    { numero: '03', titulo: 'Guarda', texto: 'Crea tu propia colección con tus obras favoritas.' },
 ]
 
 function ComoFunciona() {
@@ -9,7 +9,7 @@ function ComoFunciona() {
         <section id="como-funciona" className="py-16 md:py-24 bg-tinta text-marfil dark:bg-crema/5 dark:text-crema">
             <div className="max-w-6xl mx-auto px-4">
                 <h2 className="font-titulo text-3xl md:text-4xl text-center">
-                    {/* título, ej. "Cómo funciona" */}
+                    Cómo funciona
                 </h2>
 
                 <ol className="mt-12 flex flex-col md:flex-row gap-10 md:gap-8">

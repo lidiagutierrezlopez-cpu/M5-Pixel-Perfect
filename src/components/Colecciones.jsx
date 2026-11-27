@@ -1,26 +1,24 @@
 const colecciones = [
-    { nombre: '', obras: 0, imagen: '', alt: '' },
-    { nombre: '', obras: 0, imagen: '', alt: '' },
-    { nombre: '', obras: 0, imagen: '', alt: '' },
-    { nombre: '', obras: 0, imagen: '', alt: '' },
-    { nombre: '', obras: 0, imagen: '', alt: '' },
-    { nombre: '', obras: 0, imagen: '', alt: '' },
+    { nombre: 'Impresionismo', obras: 120, imagen: '/img/impresionismo.jpg', alt: '' },
+    { nombre: 'Arte japonés', obras: 85, imagen: '/img/japones.jpg', alt: '' },
+    { nombre: 'Antiguo Egipto', obras: 64, imagen: '/img/egipto.jpg', alt: '' },
+    { nombre: 'Retratos', obras: 150, imagen: '/img/retratos.jpg', alt: '' },
+    { nombre: 'Paisajes', obras: 98, imagen: '/img/paisajes.jpg', alt: '' },
+    { nombre: 'Escultura', obras: 72, imagen: '/img/escultura.jpg', alt: '' },
 ]
 
 function Colecciones() {
     return (
         <section id="colecciones" className="max-w-6xl mx-auto px-4 py-16 md:py-24">
-            {/* Cabecera de la sección */}
             <div className="mb-10 md:mb-12">
                 <h2 className="font-titulo text-3xl md:text-4xl">
-                    {/* título, ej. "Colecciones" */}
+                    Colecciones
                 </h2>
                 <p className="mt-3 text-tinta/80 dark:text-crema/80 max-w-prose">
-                    {/* frase corta */}
+                    Seis recorridos para empezar, desde el antiguo Egipto hasta el impresionismo.
                 </p>
             </div>
 
-            {/* Rejilla de tarjetas */}
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                 {colecciones.map((coleccion) => (
                     <article key={coleccion.nombre} className="group overflow-hidden rounded-marco shadow-cuadro bg-crema/50 dark:bg-crema/5">
