@@ -73,7 +73,7 @@ export default function Header() {
             {menuAbierto && (
                 <nav
                     id="menu-movil"
-                    className="md:hidden border-t border-texto/10 px-4 py-4 flex flex-col gap-4"
+                    className="md:hidden bg-fondo border-t border-texto/10 px-margen py-4 flex flex-col gap-4"
                 >
                     {enlaces.map((enlace) => (
                         <a
