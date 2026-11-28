@@ -24,11 +24,11 @@ export default function Hero() {
                 </div>
             </div>
 
-            <figure className="relative motion-safe:animate-aparecer [animation-delay:200ms] w-full max-w-md mx-auto md:max-w-none">
+            <figure className="relative motion-safe:animate-aparecer-retrasada w-full max-w-md mx-auto md:max-w-none">
                 <img
                     src="/img/hero.jpg"
                     alt="Óleo vertical con grupos de flores sobre un fondo oscuro. Abajo a la derecha, unas peonías de color blanco rosado, con pétalos esponjosos, descansan en el suelo rodeadas de otras flores. Encima hay racimos de pequeñas lilas azules, sobre los que crecen geranios rosas y frondosos. A la izquierda, unas hortensias en maceta forman nubes de pétalos blancos y morados. Las hojas verdes suben hacia unos geranios rojos y difuminados que se funden con la oscuridad del fondo."
-                    className="w-full aspect-4/5 object-cover rounded-marco shadow-cuadro marco-obra"
+                    className="w-full aspect-cuadro object-cover rounded-marco shadow-cuadro marco-obra"
                 />
                 <figcaption className="absolute bottom-0 right-margen translate-y-1/2 max-w-xs bg-fondo border-l-4 border-acento px-4 py-3">
                     <span className="block font-titulo text-lg italic">Flores de primavera</span>

@@ -26,7 +26,7 @@ export default function ObraDelDia() {
                     <img
                         src={obra.imagen}
                         alt={obra.alt}
-                        className="w-full aspect-16/10 object-cover rounded-marco shadow-cuadro marco-obra"
+                        className="w-full aspect-paisaje object-cover rounded-marco shadow-cuadro marco-obra"
                     />
                 </button>
             </figure>
