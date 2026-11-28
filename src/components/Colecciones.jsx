@@ -9,7 +9,7 @@ const colecciones = [
 
 function Colecciones() {
     return (
-        <section id="colecciones" className="max-w-6xl mx-auto px-4 py-16 md:py-24">
+        <section id="colecciones" className="contenedor py-seccion md:py-seccion-amplia">
             <div className="mb-10 md:mb-12">
                 <h2 className="font-titulo text-3xl md:text-4xl">
                     Colecciones

@@ -10,7 +10,7 @@ const obra = {
 
 function ObraDelDia() {
     return (
-        <section id="obra-del-dia" className="max-w-6xl mx-auto px-4 py-16 md:py-24 grid gap-8 md:grid-cols-5 md:items-center lg:grid-cols-3 xl:gap-12">
+        <section id="obra-del-dia" className="contenedor py-seccion md:py-seccion-amplia grid gap-8 md:grid-cols-5 md:items-center lg:grid-cols-3 xl:gap-12">
             <figure className="md:col-span-3 lg:col-span-2">
                 <img
                     src={obra.imagen}

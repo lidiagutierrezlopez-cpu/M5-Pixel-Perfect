@@ -29,7 +29,7 @@ function Header() {
 
     return (
         <header className="sticky top-0 z-10 bg-fondo/90 backdrop-blur border-b border-texto/10">
-            <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div className="contenedor py-4 flex items-center justify-between">
                 <a href="#inicio" className="font-titulo text-2xl">
                     El Museo En Tu Bolsillo
                 </a>

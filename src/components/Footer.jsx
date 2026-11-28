@@ -1,7 +1,7 @@
 function Footer() {
     return (
         <footer className="border-t border-texto/10">
-            <div className="max-w-6xl mx-auto px-4 py-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div className="contenedor py-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
                 <p className="font-titulo text-xl">
                     El Museo En Tu Bolsillo
                 </p>
@@ -13,7 +13,7 @@ function Footer() {
                 </nav>
             </div>
 
-            <div className="max-w-6xl mx-auto px-4 pb-10 flex flex-col md:flex-row md:justify-between gap-2 text-sm text-texto/70">
+            <div className="contenedor pb-10 flex flex-col md:flex-row md:justify-between gap-2 text-sm text-texto/70">
                 <p>
                     Imágenes: Cleveland Museum of Art, Open Access
                 </p>

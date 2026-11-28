@@ -7,7 +7,7 @@ const cifras = [
 
 function Cifras() {
     return (
-        <section id="cifras" className="max-w-6xl mx-auto px-4 py-16 md:py-24">
+        <section id="cifras" className="contenedor py-seccion md:py-seccion-amplia">
             <dl className="grid grid-cols-2 md:grid-cols-4 gap-6">
                 {cifras.map((cifra) => (
                     <div key={cifra.etiqueta} className="flex flex-col-reverse items-center text-center p-4 md:p-6 rounded-marco border border-texto/10">

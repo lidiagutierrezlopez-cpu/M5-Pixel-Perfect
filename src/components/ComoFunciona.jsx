@@ -6,8 +6,8 @@ const pasos = [
 
 function ComoFunciona() {
     return (
-        <section id="como-funciona" className="py-16 md:py-24 bg-tinta text-marfil dark:bg-crema/5 dark:text-crema">
-            <div className="max-w-6xl mx-auto px-4">
+        <section id="como-funciona" className="py-seccion md:py-seccion-amplia bg-tinta text-marfil dark:bg-crema/5 dark:text-crema">
+            <div className="contenedor">
                 <h2 className="font-titulo text-3xl md:text-4xl text-center">
                     Cómo funciona
                 </h2>

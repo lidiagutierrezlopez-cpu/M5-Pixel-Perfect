@@ -1,6 +1,6 @@
 function Hero() {
     return (
-        <section id="inicio" className="max-w-6xl mx-auto px-4 py-16 md:py-24 grid gap-12 md:grid-cols-2 md:items-center xl:gap-20">
+        <section id="inicio" className="contenedor py-seccion md:py-seccion-amplia grid gap-12 md:grid-cols-2 md:items-center xl:gap-20">
             <div className="motion-safe:animate-aparecer">
                 <p className="text-sm uppercase tracking-widest text-acento">
                     Arte de dominio público
