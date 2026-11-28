@@ -21,14 +21,14 @@ function Colecciones() {
 
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                 {colecciones.map((coleccion) => (
-                    <article key={coleccion.nombre} className="group overflow-hidden rounded-marco shadow-cuadro bg-superficie">
+                    <article key={coleccion.nombre} className="group overflow-hidden rounded-marco shadow-cuadro bg-superficie transition duration-300 motion-safe:hover:-translate-y-1 hover:shadow-cuadro-elevado">
                         <img
                             src={coleccion.imagen}
                             alt={coleccion.alt}
                             className="w-full aspect-4/3 object-cover transition-transform duration-500 group-hover:scale-105"
                         />
                         <div className="p-4 flex items-center justify-between">
-                            <h3 className="font-titulo text-xl">{coleccion.nombre}</h3>
+                            <h3 className="font-titulo text-xl transition-colors group-hover:text-acento">{coleccion.nombre}</h3>
                             <span className="text-sm text-acento">{coleccion.obras} obras</span>
                         </div>
                     </article>

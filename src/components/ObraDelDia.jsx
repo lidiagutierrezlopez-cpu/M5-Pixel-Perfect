@@ -11,15 +11,15 @@ const obra = {
 function ObraDelDia() {
     return (
         <section id="obra-del-dia" className="contenedor py-seccion md:py-seccion-amplia grid gap-8 md:grid-cols-5 md:items-center lg:grid-cols-3 xl:gap-12">
-            <figure className="md:col-span-3 lg:col-span-2">
+            <figure className="peer md:col-span-3 lg:col-span-2">
                 <img
                     src={obra.imagen}
                     alt={obra.alt}
-                    className="w-full aspect-16/10 object-cover rounded-marco shadow-cuadro dark:ring-1 dark:ring-dorado-claro/40"
+                    className="w-full aspect-16/10 object-cover rounded-marco shadow-cuadro outline-8 outline-acento/60"
                 />
             </figure>
 
-            <div className="border-l-4 border-acento pl-6 md:col-span-2 lg:col-span-1">
+            <div className="relative border-l-4 border-acento pl-6 md:col-span-2 lg:col-span-1 lg:p-8 lg:bg-fondo lg:-translate-x-24 lg:peer-hover:translate-x-0 xl:-mr-16 motion-safe:transition-transform duration-500 ease-out">
                 <p className="text-sm uppercase tracking-widest text-acento">Obra del día</p>
                 <h2 className="mt-3 font-titulo text-2xl md:text-3xl lg:text-4xl text-balance hyphens-auto">{obra.titulo}</h2>
                 <p className="mt-2 italic">{obra.autor}, {obra.anio}</p>

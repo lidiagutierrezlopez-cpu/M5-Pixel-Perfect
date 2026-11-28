@@ -28,9 +28,9 @@ function Hero() {
                 <img
                     src="/img/hero.jpg"
                     alt="Óleo vertical con grupos de flores sobre un fondo oscuro. Abajo a la derecha, unas peonías de color blanco rosado, con pétalos esponjosos, descansan en el suelo rodeadas de otras flores. Encima hay racimos de pequeñas lilas azules, sobre los que crecen geranios rosas y frondosos. A la izquierda, unas hortensias en maceta forman nubes de pétalos blancos y morados. Las hojas verdes suben hacia unos geranios rojos y difuminados que se funden con la oscuridad del fondo."
-                    className="w-full aspect-4/5 object-cover rounded-marco shadow-cuadro dark:ring-1 dark:ring-dorado-claro/40"
+                    className="w-full aspect-4/5 object-cover rounded-marco shadow-cuadro outline-8 outline-acento/60"
                 />
-                <figcaption className="mt-3 text-sm italic text-texto/70">
+                <figcaption className="mt-5 text-sm italic text-texto/70">
                     Spring Flowers, Claude Monet, 1864
                 </figcaption>
             </figure>
