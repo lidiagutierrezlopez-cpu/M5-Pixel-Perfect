@@ -1,4 +1,4 @@
-function Footer() {
+export default function Footer() {
     return (
         <footer className="border-t border-texto/10">
             <div className="contenedor py-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
@@ -24,5 +24,3 @@ function Footer() {
         </footer>
     )
 }
-
-export default Footer

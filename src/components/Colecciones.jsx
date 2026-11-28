@@ -7,7 +7,7 @@ const colecciones = [
     { nombre: 'Escultura', obras: 72, imagen: '/img/escultura.jpg', alt: 'Fata Morgana, Giambologna, c. 1572' },
 ]
 
-function Colecciones() {
+export default function Colecciones() {
     return (
         <section id="colecciones" className="contenedor py-seccion md:py-seccion-amplia">
             <div className="mb-10 md:mb-12">
@@ -37,5 +37,3 @@ function Colecciones() {
         </section>
     )
 }
-
-export default Colecciones

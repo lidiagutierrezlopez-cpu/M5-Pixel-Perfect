@@ -4,7 +4,7 @@ const pasos = [
     { numero: '03', titulo: 'Guarda', texto: 'Crea tu propia colección con tus obras favoritas.' },
 ]
 
-function ComoFunciona() {
+export default function ComoFunciona() {
     return (
         <section id="como-funciona" className="py-seccion md:py-seccion-amplia bg-tinta text-marfil dark:bg-crema/5 dark:text-crema">
             <div className="contenedor">
@@ -25,5 +25,3 @@ function ComoFunciona() {
         </section>
     )
 }
-
-export default ComoFunciona

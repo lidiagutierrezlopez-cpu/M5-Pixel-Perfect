@@ -5,7 +5,7 @@ const cifras = [
     { valor: '100 %', etiqueta: 'Gratis' },
 ]
 
-function Cifras() {
+export default function Cifras() {
     return (
         <section id="cifras" className="contenedor py-seccion md:py-seccion-amplia">
             <dl className="grid grid-cols-2 md:grid-cols-4 gap-6">
@@ -19,5 +19,3 @@ function Cifras() {
         </section>
     )
 }
-
-export default Cifras

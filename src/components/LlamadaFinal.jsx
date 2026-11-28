@@ -1,4 +1,4 @@
-function LlamadaFinal() {
+export default function LlamadaFinal() {
     return (
         <section id="contacto" className="contenedor py-seccion md:py-seccion-amplia">
             <div className="rounded-marco bg-burdeos text-marfil px-6 py-12 md:px-12 md:py-16 text-center shadow-cuadro dark:ring-1 dark:ring-dorado-claro/40">
@@ -21,5 +21,3 @@ function LlamadaFinal() {
         </section>
     )
 }
-
-export default LlamadaFinal

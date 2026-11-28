@@ -8,7 +8,7 @@ const obra = {
     alt: 'Óleo horizontal con el mar en la mitad inferior y un cielo azul despejado en la superior. Desde la derecha entra un acantilado en tonos melocotón, crema y amarillo, con hierba verde en lo alto, que se refleja en el agua. En la estrecha playa se ven pequeñas figuras de personas, y a la izquierda, dunas de arena en el horizonte.',
 }
 
-function ObraDelDia() {
+export default function ObraDelDia() {
     return (
         <section id="obra-del-dia" className="contenedor py-seccion md:py-seccion-amplia grid gap-8 md:grid-cols-5 md:items-center lg:grid-cols-3 xl:gap-12">
             <figure className="peer md:col-span-3 lg:col-span-2">
@@ -29,5 +29,3 @@ function ObraDelDia() {
         </section>
     )
 }
-
-export default ObraDelDia

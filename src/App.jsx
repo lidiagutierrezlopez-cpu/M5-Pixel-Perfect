@@ -6,24 +6,23 @@ import ObraDelDia from './components/ObraDelDia'
 import Cifras from './components/Cifras'
 import LlamadaFinal from './components/LlamadaFinal'
 import Footer from './components/Footer'
+import Revelar from './components/Revelar'
 
-function App() {
+export default function App() {
     return (
         <>
             <Header />
 
             <main>
                 <Hero />
-                <Colecciones />
-                <ComoFunciona />
-                <ObraDelDia />
-                <Cifras />
-                <LlamadaFinal />
+                <Revelar><Colecciones /></Revelar>
+                <Revelar><ComoFunciona /></Revelar>
+                <Revelar><ObraDelDia /></Revelar>
+                <Revelar><Cifras /></Revelar>
+                <Revelar><LlamadaFinal /></Revelar>
             </main>
 
             <Footer />
         </>
     )
 }
-
-export default App

@@ -1,4 +1,4 @@
-function Hero() {
+export default function Hero() {
     return (
         <section id="inicio" className="contenedor py-seccion md:py-seccion-amplia grid gap-12 md:grid-cols-2 md:items-center xl:gap-20">
             <div className="motion-safe:animate-aparecer">
@@ -37,5 +37,3 @@ function Hero() {
         </section>
     )
 }
-
-export default Hero

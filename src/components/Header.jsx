@@ -6,7 +6,7 @@ const enlaces = [
     { texto: 'Contacto', href: '#contacto' },
 ]
 
-function Header() {
+export default function Header() {
     const [oscuro, setOscuro] = useState(() => document.documentElement.classList.contains('dark'));
     const [menuAbierto, setMenuAbierto] = useState(false)
 
@@ -90,5 +90,3 @@ function Header() {
         </header>
     )
 }
-
-export default Header
