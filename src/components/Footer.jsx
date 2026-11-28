@@ -13,7 +13,7 @@ function Footer() {
                 </nav>
             </div>
 
-            <div className="max-w-6xl mx-auto px-4 pb-10 flex flex-col md:flex-row md:justify-between gap-2 text-sm text-texto/60">
+            <div className="max-w-6xl mx-auto px-4 pb-10 flex flex-col md:flex-row md:justify-between gap-2 text-sm text-texto/70">
                 <p>
                     Imágenes: Cleveland Museum of Art, Open Access
                 </p>
