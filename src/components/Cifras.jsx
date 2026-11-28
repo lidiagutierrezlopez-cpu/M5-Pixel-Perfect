@@ -8,11 +8,11 @@ const cifras = [
 export default function Cifras() {
     return (
         <section id="cifras" className="contenedor py-seccion md:py-seccion-amplia">
-            <dl className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <dl className="grid grid-cols-2 md:grid-cols-4 gap-y-bloque border-y border-acento/40 py-bloque md:divide-x md:divide-acento/30">
                 {cifras.map((cifra) => (
-                    <div key={cifra.etiqueta} className="flex flex-col-reverse items-center text-center p-4 md:p-6 rounded-marco border border-texto/10">
-                        <dt className="mt-2 text-sm uppercase tracking-widest text-texto/70">{cifra.etiqueta}</dt>
-                        <dd className="font-titulo text-3xl md:text-5xl text-acento">{cifra.valor}</dd>
+                    <div key={cifra.etiqueta} className="flex flex-col-reverse items-center text-center px-4">
+                        <dt className="mt-3 text-sm uppercase tracking-widest text-texto/70 before:block before:w-8 before:h-px before:mx-auto before:mb-3 before:bg-acento">{cifra.etiqueta}</dt>
+                        <dd className="font-titulo text-3xl md:text-5xl text-acento lining-nums tabular-nums">{cifra.valor}</dd>
                     </div>
                 ))}
             </dl>
