@@ -1,3 +1,5 @@
+import { useState } from 'react'
+
 const obra = {
     titulo: 'Marea baja en Pourville, cerca de Dieppe',
     autor: 'Claude Monet',
@@ -9,18 +11,27 @@ const obra = {
 }
 
 export default function ObraDelDia() {
+    const [apartada, setApartada] = useState(false)
+
     return (
         <section id="obra-del-dia" className="contenedor py-seccion md:py-seccion-amplia grid gap-8 md:grid-cols-5 md:items-center lg:grid-cols-3 xl:gap-bloque">
             <figure className="peer md:col-span-3 lg:col-span-2">
-                <img
-                    src={obra.imagen}
-                    alt={obra.alt}
-                    className="w-full aspect-16/10 object-cover rounded-marco shadow-cuadro marco-obra"
-                />
+                <button
+                    type="button"
+                    onClick={() => setApartada(!apartada)}
+                    aria-pressed={apartada}
+                    className="block w-full rounded-marco lg:cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-12 focus-visible:outline-texto"
+                >
+                    <span className="sr-only">Apartar la ficha para ver la obra completa. </span>
+                    <img
+                        src={obra.imagen}
+                        alt={obra.alt}
+                        className="w-full aspect-16/10 object-cover rounded-marco shadow-cuadro marco-obra"
+                    />
+                </button>
             </figure>
 
-            <div className="relative border-l-4 border-acento pl-6 md:col-span-2 lg:col-span-1 lg:p-8 lg:bg-fondo lg:-translate-x-24 lg:peer-hover:translate-x-0 xl:-mr-16 motion-safe:transition-transform duration-500 ease-out">
-                <p className="text-sm uppercase tracking-widest text-acento">Obra del día</p>
+            <div className={`relative border-l-4 border-acento pl-6 md:col-span-2 lg:col-span-1 lg:p-8 lg:bg-fondo xl:-mr-extension motion-safe:transition-transform duration-500 ease-out ${apartada ? 'lg:translate-x-0' : 'lg:-translate-x-solape lg:peer-hover:translate-x-0'}`}>                <p className="text-sm uppercase tracking-widest text-acento">Obra del día</p>
                 <h2 className="mt-3 font-titulo text-2xl md:text-3xl lg:text-4xl text-balance hyphens-auto">{obra.titulo}</h2>
                 <p className="mt-2 italic">{obra.autor}, {obra.anio}</p>
                 <p className="mt-1 text-sm text-texto/70">{obra.tecnica}</p>

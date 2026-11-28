@@ -31,6 +31,8 @@
     --spacing-seccion-amplia: 6rem;
     --spacing-bloque: 3rem;
     --spacing-marco: 0.5rem;
+    --spacing-solape: 6rem;
+    --spacing-extension: 4rem;
 
     --color-banda: var(--color-tinta);
     --color-sobre-banda: var(--color-marfil);
