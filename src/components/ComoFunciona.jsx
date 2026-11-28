@@ -6,7 +6,7 @@ const pasos = [
 
 export default function ComoFunciona() {
     return (
-        <section id="como-funciona" className="py-seccion md:py-seccion-amplia bg-tinta text-marfil dark:bg-crema/5 dark:text-crema">
+        <section id="como-funciona" className="py-seccion md:py-seccion-amplia bg-banda text-sobre-banda">
             <div className="contenedor">
                 <h2 className="font-titulo text-3xl md:text-4xl text-center">
                     Cómo funciona
@@ -15,9 +15,9 @@ export default function ComoFunciona() {
                 <ol className="mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
                     {pasos.map((paso) => (
                         <li key={paso.numero} className="text-center md:text-left">
-                            <span className="font-titulo text-5xl text-dorado-claro">{paso.numero}</span>
+                            <span className="font-titulo text-5xl text-acento-banda">{paso.numero}</span>
                             <h3 className="mt-4 text-xl font-semibold">{paso.titulo}</h3>
-                            <p className="mt-2 text-marfil/80 dark:text-crema/80">{paso.texto}</p>
+                            <p className="mt-2 text-sobre-banda/80">{paso.texto}</p>
                         </li>
                     ))}
                 </ol>

@@ -30,6 +30,10 @@
     --spacing-seccion: 4rem;
     --spacing-seccion-amplia: 6rem;
 
+    --color-banda: var(--color-tinta);
+    --color-sobre-banda: var(--color-marfil);
+    --color-acento-banda: var(--color-dorado-claro);
+
     --animate-aparecer: aparecer 0.8s ease-out both;
 
     @keyframes aparecer {
@@ -64,5 +68,7 @@
         --color-texto: var(--color-crema);
         --color-acento: var(--color-dorado-claro);
         --color-superficie: color-mix(in oklab, var(--color-crema) 5%, transparent);
+        --color-banda: color-mix(in oklab, var(--color-burdeos) 35%, var(--color-noche));
+        --color-sobre-banda: var(--color-crema);
     }
 }
