@@ -6,7 +6,7 @@
 @theme {
     --color-marfil: #F5F1E8;
     --color-tinta: #1F1B16;
-    --color-dorado: #A8832F;
+    --color-dorado: #7F611C;
     --color-burdeos: #7B2D2D;
 
     --color-noche: #141210;
@@ -14,7 +14,7 @@
     --color-dorado-claro: #D6B25E;
 
     --font-titulo: "Playfair Display", serif;
-    --font-texto: "Inter", sans-serif;;
+    --font-texto: "Inter", sans-serif;
 
     --shadow-cuadro: 0 10px 25px rgb(0 0 0 / 0.25);
     --radius-marco: 0.25rem;

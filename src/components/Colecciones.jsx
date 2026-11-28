@@ -25,7 +25,7 @@ function Colecciones() {
                         <img
                             src={coleccion.imagen}
                             alt={coleccion.alt}
-                            className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105"
+                            className="w-full aspect-4/3 object-cover transition-transform duration-500 group-hover:scale-105"
                         />
                         <div className="p-4 flex items-center justify-between">
                             <h3 className="font-titulo text-xl">{coleccion.nombre}</h3>

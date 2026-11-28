@@ -1,10 +1,11 @@
 import { useState, useEffect } from 'react'
 
 function Header() {
-    const [oscuro, setOscuro] = useState(false);
+    const [oscuro, setOscuro] = useState(() => document.documentElement.classList.contains('dark'));
 
     useEffect(() => {
         document.documentElement.classList.toggle("dark", oscuro)
+        localStorage.setItem('tema', oscuro ? 'oscuro' : 'claro')
     }, [oscuro])
 
     function cambiarModo(){
@@ -28,6 +29,7 @@ function Header() {
                     type="button"
                     onClick={cambiarModo}
                     aria-label="Cambiar modo de color"
+                    aria-pressed={oscuro}
                     className="p-2 rounded-marco border border-dorado dark:border-dorado-claro"
                 >
                     {oscuro ? '☀️' : '🌙'}

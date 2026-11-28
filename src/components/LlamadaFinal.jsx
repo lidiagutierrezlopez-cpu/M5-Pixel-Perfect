@@ -10,10 +10,10 @@ function LlamadaFinal() {
                 </p>
 
                 <div className="mt-8 flex flex-col md:flex-row justify-center gap-4">
-                    <a href="" className="px-6 py-3 rounded-marco bg-marfil text-burdeos font-semibold hover:opacity-90 transition">
+                    <a href="#colecciones" className="px-6 py-3 rounded-marco bg-marfil text-burdeos font-semibold hover:opacity-90 transition">
                         Entrar a la galería
                     </a>
-                    <a href="" className="px-6 py-3 rounded-marco border border-marfil/50 hover:border-marfil transition">
+                    <a href="mailto:soporteMuseo@gmail.com" className="px-6 py-3 rounded-marco border border-marfil/50 hover:border-marfil transition">
                         Escríbenos
                     </a>
                 </div>
