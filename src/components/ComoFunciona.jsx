@@ -12,9 +12,9 @@ function ComoFunciona() {
                     Cómo funciona
                 </h2>
 
-                <ol className="mt-12 flex flex-col md:flex-row gap-10 md:gap-8">
+                <ol className="mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
                     {pasos.map((paso) => (
-                        <li key={paso.numero} className="flex-1 text-center md:text-left">
+                        <li key={paso.numero} className="text-center md:text-left">
                             <span className="font-titulo text-5xl text-dorado-claro">{paso.numero}</span>
                             <h3 className="mt-4 text-xl font-semibold">{paso.titulo}</h3>
                             <p className="mt-2 text-marfil/80 dark:text-crema/80">{paso.texto}</p>
