@@ -15,7 +15,7 @@ export default function Hero() {
                 </p>
 
                 <div className="mt-8 flex flex-wrap gap-4">
-                    <a href="#colecciones" className="px-6 py-3 rounded-marco bg-burdeos text-marfil hover:opacity-90 transition">
+                    <a href="#colecciones" className="px-6 py-3 rounded-marco bg-destacado text-sobre-destacado hover:opacity-90 transition">
                         Ver colecciones
                     </a>
                     <a href="#como-funciona" className="px-6 py-3 rounded-marco border border-texto/30 hover:border-acento transition">

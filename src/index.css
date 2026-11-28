@@ -34,6 +34,9 @@
     --color-sobre-banda: var(--color-marfil);
     --color-acento-banda: var(--color-dorado-claro);
 
+    --color-destacado: var(--color-burdeos);
+    --color-sobre-destacado: var(--color-marfil);
+
     --animate-aparecer: aparecer 0.8s ease-out both;
 
     @keyframes aparecer {
