@@ -19,12 +19,12 @@ function ObraDelDia() {
                 />
             </figure>
 
-            <div className="border-l-4 border-dorado dark:border-dorado-claro pl-6 md:col-span-2 lg:col-span-1">
-                <p className="text-sm uppercase tracking-widest text-dorado dark:text-dorado-claro">Obra del día</p>
+            <div className="border-l-4 border-acento pl-6 md:col-span-2 lg:col-span-1">
+                <p className="text-sm uppercase tracking-widest text-acento">Obra del día</p>
                 <h2 className="mt-3 font-titulo text-2xl md:text-3xl lg:text-4xl text-balance hyphens-auto">{obra.titulo}</h2>
                 <p className="mt-2 italic">{obra.autor}, {obra.anio}</p>
-                <p className="mt-1 text-sm text-tinta/70 dark:text-crema/70">{obra.tecnica}</p>
-                <p className="mt-6 text-tinta/80 dark:text-crema/80">{obra.descripcion}</p>
+                <p className="mt-1 text-sm text-texto/70">{obra.tecnica}</p>
+                <p className="mt-6 text-texto/80">{obra.descripcion}</p>
             </div>
         </section>
     )

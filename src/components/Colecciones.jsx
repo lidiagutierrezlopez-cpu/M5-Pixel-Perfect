@@ -14,14 +14,14 @@ function Colecciones() {
                 <h2 className="font-titulo text-3xl md:text-4xl">
                     Colecciones
                 </h2>
-                <p className="mt-3 text-tinta/80 dark:text-crema/80 max-w-prose">
+                <p className="mt-3 text-texto/80 max-w-prose">
                     Seis recorridos para empezar, desde el antiguo Egipto hasta el impresionismo.
                 </p>
             </div>
 
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                 {colecciones.map((coleccion) => (
-                    <article key={coleccion.nombre} className="group overflow-hidden rounded-marco shadow-cuadro bg-crema/50 dark:bg-crema/5">
+                    <article key={coleccion.nombre} className="group overflow-hidden rounded-marco shadow-cuadro bg-superficie">
                         <img
                             src={coleccion.imagen}
                             alt={coleccion.alt}
@@ -29,7 +29,7 @@ function Colecciones() {
                         />
                         <div className="p-4 flex items-center justify-between">
                             <h3 className="font-titulo text-xl">{coleccion.nombre}</h3>
-                            <span className="text-sm text-dorado dark:text-dorado-claro">{coleccion.obras} obras</span>
+                            <span className="text-sm text-acento">{coleccion.obras} obras</span>
                         </div>
                     </article>
                 ))}

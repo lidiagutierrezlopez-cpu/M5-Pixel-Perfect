@@ -28,7 +28,7 @@ function Header() {
     }
 
     return (
-        <header className="sticky top-0 z-10 bg-marfil/90 dark:bg-noche/90 backdrop-blur border-b border-tinta/10 dark:border-crema/10">
+        <header className="sticky top-0 z-10 bg-fondo/90 backdrop-blur border-b border-texto/10">
             <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
                 <a href="#inicio" className="font-titulo text-2xl">
                     El Museo En Tu Bolsillo
@@ -39,7 +39,7 @@ function Header() {
                         <a
                             key={enlace.href}
                             href={enlace.href}
-                            className="hover:text-dorado dark:hover:text-dorado-claro transition-colors"
+                            className="hover:text-acento transition-colors"
                         >
                             {enlace.texto}
                         </a>
@@ -52,7 +52,7 @@ function Header() {
                         onClick={cambiarModo}
                         aria-label="Cambiar modo de color"
                         aria-pressed={oscuro}
-                        className="p-2 rounded-marco border border-dorado dark:border-dorado-claro"
+                        className="p-2 rounded-marco border border-acento"
                     >
                         {oscuro ? '☀️' : '🌙'}
                     </button>
@@ -63,7 +63,7 @@ function Header() {
                         aria-label={menuAbierto ? "Cerrar menú" : "Abrir menú"}
                         aria-expanded={menuAbierto}
                         aria-controls="menu-movil"
-                        className="md:hidden p-2 rounded-marco border border-dorado dark:border-dorado-claro"
+                        className="md:hidden p-2 rounded-marco border border-acento"
                     >
                         {menuAbierto ? "X" : "☰"}
                     </button>
@@ -73,14 +73,14 @@ function Header() {
             {menuAbierto && (
                 <nav
                     id="menu-movil"
-                    className="md:hidden border-t border-tinta/10 dark:border-crema/10 px-4 py-4 flex flex-col gap-4"
+                    className="md:hidden border-t border-texto/10 px-4 py-4 flex flex-col gap-4"
                 >
                     {enlaces.map((enlace) => (
                         <a
                             key={enlace.href}
                             href={enlace.href}
                             onClick={cerrarMenu}
-                            className="py-2 hover:text-dorado dark:hover:text-dorado-claro transition-colors"
+                            className="py-2 hover:text-acento transition-colors"
                         >
                             {enlace.texto}
                         </a>

@@ -13,6 +13,11 @@
     --color-crema: #EFE8D8;
     --color-dorado-claro: #D6B25E;
 
+    --color-fondo: var(--color-marfil);
+    --color-texto: var(--color-tinta);
+    --color-acento: var(--color-dorado);
+    --color-superficie: color-mix(in oklab, var(--color-crema) 50%, transparent);
+
     --font-titulo: "Playfair Display", serif;
     --font-texto: "Inter", sans-serif;
 
@@ -39,6 +44,13 @@
     }
 
     body {
-        @apply bg-marfil text-tinta font-texto dark:bg-noche dark:text-crema;
+        @apply bg-fondo text-texto font-texto;
+    }
+
+    .dark {
+        --color-fondo: var(--color-noche);
+        --color-texto: var(--color-crema);
+        --color-acento: var(--color-dorado-claro);
+        --color-superficie: color-mix(in oklab, var(--color-crema) 5%, transparent);
     }
 }
