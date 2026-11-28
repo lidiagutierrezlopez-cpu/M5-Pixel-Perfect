@@ -29,6 +29,8 @@
     --spacing-margen: 1rem;
     --spacing-seccion: 4rem;
     --spacing-seccion-amplia: 6rem;
+    --spacing-bloque: 3rem;
+    --spacing-marco: 0.5rem;
 
     --color-banda: var(--color-tinta);
     --color-sobre-banda: var(--color-marfil);
@@ -55,6 +57,12 @@
     max-width: var(--container-pagina);
     margin-inline: auto;
     padding-inline: var(--spacing-margen);
+}
+
+@utility marco-obra {
+    outline-style: solid;
+    outline-width: var(--spacing-marco);
+    outline-color: color-mix(in oklab, var(--color-acento) 60%, transparent);
 }
 
 @layer base {

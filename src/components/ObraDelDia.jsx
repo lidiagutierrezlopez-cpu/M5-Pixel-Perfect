@@ -10,12 +10,12 @@ const obra = {
 
 export default function ObraDelDia() {
     return (
-        <section id="obra-del-dia" className="contenedor py-seccion md:py-seccion-amplia grid gap-8 md:grid-cols-5 md:items-center lg:grid-cols-3 xl:gap-12">
+        <section id="obra-del-dia" className="contenedor py-seccion md:py-seccion-amplia grid gap-8 md:grid-cols-5 md:items-center lg:grid-cols-3 xl:gap-bloque">
             <figure className="peer md:col-span-3 lg:col-span-2">
                 <img
                     src={obra.imagen}
                     alt={obra.alt}
-                    className="w-full aspect-16/10 object-cover rounded-marco shadow-cuadro outline-8 outline-acento/60"
+                    className="w-full aspect-16/10 object-cover rounded-marco shadow-cuadro marco-obra"
                 />
             </figure>
 

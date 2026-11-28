@@ -1,6 +1,6 @@
 export default function Hero() {
     return (
-        <section id="inicio" className="contenedor py-seccion md:py-seccion-amplia grid gap-12 md:grid-cols-2 md:items-center xl:gap-20">
+        <section id="inicio" className="contenedor py-seccion md:py-seccion-amplia grid gap-bloque md:grid-cols-2 md:items-center xl:gap-20">
             <div className="motion-safe:animate-aparecer">
                 <p className="text-sm uppercase tracking-widest text-acento">
                     Arte de dominio público
@@ -28,7 +28,7 @@ export default function Hero() {
                 <img
                     src="/img/hero.jpg"
                     alt="Óleo vertical con grupos de flores sobre un fondo oscuro. Abajo a la derecha, unas peonías de color blanco rosado, con pétalos esponjosos, descansan en el suelo rodeadas de otras flores. Encima hay racimos de pequeñas lilas azules, sobre los que crecen geranios rosas y frondosos. A la izquierda, unas hortensias en maceta forman nubes de pétalos blancos y morados. Las hojas verdes suben hacia unos geranios rojos y difuminados que se funden con la oscuridad del fondo."
-                    className="w-full aspect-4/5 object-cover rounded-marco shadow-cuadro outline-8 outline-acento/60"
+                    className="w-full aspect-4/5 object-cover rounded-marco shadow-cuadro marco-obra"
                 />
                 <figcaption className="mt-5 text-sm italic text-texto/70">
                     Spring Flowers, Claude Monet, 1864

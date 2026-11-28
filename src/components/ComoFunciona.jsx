@@ -12,7 +12,7 @@ export default function ComoFunciona() {
                     Cómo funciona
                 </h2>
 
-                <ol className="mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
+                <ol className="mt-bloque grid gap-10 md:grid-cols-3 md:gap-8">
                     {pasos.map((paso) => (
                         <li key={paso.numero} className="text-center md:text-left">
                             <span className="font-titulo text-5xl text-acento-banda">{paso.numero}</span>

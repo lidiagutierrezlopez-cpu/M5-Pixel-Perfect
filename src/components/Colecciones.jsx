@@ -10,7 +10,7 @@ const colecciones = [
 export default function Colecciones() {
     return (
         <section id="colecciones" className="contenedor py-seccion md:py-seccion-amplia">
-            <div className="mb-10 md:mb-12">
+            <div className="mb-10 md:mb-bloque">
                 <h2 className="font-titulo text-3xl md:text-4xl">
                     Colecciones
                 </h2>

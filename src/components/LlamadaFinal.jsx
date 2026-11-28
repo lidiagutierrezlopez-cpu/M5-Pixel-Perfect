@@ -1,7 +1,7 @@
 export default function LlamadaFinal() {
     return (
         <section id="contacto" className="contenedor py-seccion md:py-seccion-amplia">
-            <div className="rounded-marco bg-destacado text-sobre-destacado px-6 py-12 md:px-12 md:py-16 text-center shadow-cuadro dark:ring-1 dark:ring-acento/40">
+            <div className="rounded-marco bg-destacado text-sobre-destacado px-6 py-bloque md:px-bloque md:py-16 text-center shadow-cuadro dark:ring-1 dark:ring-acento/40">
                 <h2 className="font-titulo text-3xl md:text-4xl">
                     Empieza tu visita
                 </h2>
