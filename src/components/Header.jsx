@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { IconoSol, IconoLuna, IconoMenu, IconoCerrar } from './Iconos'
 
 const enlaces = [
     { texto: 'Colecciones', href: '#colecciones' },
@@ -54,7 +55,7 @@ export default function Header() {
                         aria-pressed={oscuro}
                         className="p-2 rounded-marco border border-acento"
                     >
-                        {oscuro ? '☀️' : '🌙'}
+                        {oscuro ? <IconoSol /> : <IconoLuna />}
                     </button>
 
                     <button
@@ -65,7 +66,7 @@ export default function Header() {
                         aria-controls="menu-movil"
                         className="md:hidden p-2 rounded-marco border border-acento"
                     >
-                        {menuAbierto ? "X" : "☰"}
+                        {menuAbierto ? <IconoCerrar /> : <IconoMenu />}
                     </button>
                 </div>
             </div>
