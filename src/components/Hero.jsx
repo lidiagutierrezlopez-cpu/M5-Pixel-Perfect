@@ -24,7 +24,7 @@ export default function Hero() {
                 </div>
             </div>
 
-            <figure className="relative motion-safe:animate-aparecer-retrasada w-full max-w-md mx-auto md:max-w-none">
+            <figure className="relative motion-safe:animate-aparecer-retrasada w-full max-w-md mx-auto md:max-w-none mb-bloque">
                 <img
                     src="/img/hero.jpg"
                     alt="Óleo vertical con grupos de flores sobre un fondo oscuro. Abajo a la derecha, unas peonías de color blanco rosado, con pétalos esponjosos, descansan en el suelo rodeadas de otras flores. Encima hay racimos de pequeñas lilas azules, sobre los que crecen geranios rosas y frondosos. A la izquierda, unas hortensias en maceta forman nubes de pétalos blancos y morados. Las hojas verdes suben hacia unos geranios rojos y difuminados que se funden con la oscuridad del fondo."

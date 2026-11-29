@@ -12,6 +12,7 @@
     --color-noche: #141210;
     --color-crema: #EFE8D8;
     --color-dorado-claro: #D6B25E;
+    --color-burdeos-claro: #A84444;
 
     --color-fondo: var(--color-marfil);
     --color-texto: var(--color-tinta);
@@ -87,5 +88,6 @@
         --color-superficie: color-mix(in oklab, var(--color-crema) 5%, transparent);
         --color-banda: color-mix(in oklab, var(--color-burdeos) 35%, var(--color-noche));
         --color-sobre-banda: var(--color-crema);
+        --color-destacado: var(--color-burdeos-claro);
     }
 }
