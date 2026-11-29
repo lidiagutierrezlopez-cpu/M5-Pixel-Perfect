@@ -13,7 +13,7 @@ export default function App() {
         <>
             <Header />
 
-            <main>
+            <main className="overflow-x-clip">
                 <Hero />
                 <Revelar><Colecciones /></Revelar>
                 <Revelar><ComoFunciona /></Revelar>

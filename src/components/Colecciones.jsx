@@ -10,7 +10,7 @@ const colecciones = [
 export default function Colecciones() {
     return (
         <section id="colecciones" className="contenedor py-seccion md:py-seccion-amplia">
-            <div className="mb-10 md:mb-bloque">
+            <div className="mb-respiro md:mb-bloque">
                 <h2 className="font-titulo text-3xl md:text-4xl">
                     Colecciones
                 </h2>
@@ -19,7 +19,7 @@ export default function Colecciones() {
                 </p>
             </div>
 
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-hueco md:grid-cols-2 lg:grid-cols-3">
                 {colecciones.map((coleccion) => (
                     <article key={coleccion.nombre} className="group overflow-hidden rounded-marco shadow-cuadro bg-superficie transition duration-300 motion-safe:hover:-translate-y-1 hover:shadow-cuadro-elevado">
                         <img

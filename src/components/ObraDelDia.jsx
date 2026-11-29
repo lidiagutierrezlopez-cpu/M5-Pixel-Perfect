@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 
 const obra = {
     titulo: 'Marea baja en Pourville, cerca de Dieppe',
@@ -12,6 +12,22 @@ const obra = {
 
 export default function ObraDelDia() {
     const [apartada, setApartada] = useState(false)
+
+    useEffect(() => {
+        if (!apartada) {
+            return
+        }
+
+        function alPulsarTecla(evento) {
+            if (evento.key === 'Escape') {
+                setApartada(false)
+            }
+        }
+
+        window.addEventListener('keydown', alPulsarTecla)
+
+        return () => window.removeEventListener('keydown', alPulsarTecla)
+    }, [apartada])
 
     return (
         <section id="obra-del-dia" className="contenedor py-seccion md:py-seccion-amplia grid gap-8 md:grid-cols-5 md:items-center lg:grid-cols-3 xl:gap-bloque">
@@ -31,7 +47,8 @@ export default function ObraDelDia() {
                 </button>
             </figure>
 
-            <div className={`relative border-l-4 border-acento pl-6 md:col-span-2 lg:col-span-1 lg:p-8 lg:bg-fondo xl:-mr-extension motion-safe:transition-transform duration-500 ease-out ${apartada ? 'lg:translate-x-0' : 'lg:-translate-x-solape lg:peer-hover:translate-x-0'}`}>                <p className="text-sm uppercase tracking-widest text-acento">Obra del día</p>
+            <div className={`relative border-l-4 border-acento pl-6 md:col-span-2 lg:col-span-1 lg:p-8 lg:bg-fondo xl:-mr-extension motion-safe:transition-transform duration-500 ease-out ${apartada ? 'lg:translate-x-0' : 'lg:-translate-x-solape lg:peer-hover:translate-x-0'}`}>
+                <p className="text-sm uppercase tracking-widest text-acento">Obra del día</p>
                 <h2 className="mt-3 font-titulo text-2xl md:text-3xl lg:text-4xl text-balance hyphens-auto">{obra.titulo}</h2>
                 <p className="mt-2 italic">{obra.autor}, {obra.anio}</p>
                 <p className="mt-1 text-sm text-texto/70">{obra.tecnica}</p>
